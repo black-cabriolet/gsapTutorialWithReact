@@ -1,5 +1,16 @@
+import {useGSAP} from "@gsap/react";
+import gsap from "gsap";
+
 const GsapFrom = () => {
   // TODO: Implement the gsap.from() method
+    useGSAP(()=>{
+        gsap.from("#green-box",{
+            x:0,
+            repeat:-1,
+            yoyo:false,
+            rotation:360
+        })
+    },[])
 
   return (
     <main>
